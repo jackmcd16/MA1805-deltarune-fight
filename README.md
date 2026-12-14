@@ -1,1 +1,11 @@
-# MA1805-deltarune-fight
+# FINAL PROJECT - Deltarune Fight: The Flock
+My final project is themed around Surveillance; I created a fight against a Flock Camera in the Deltarune style. Deltarune characters are personifications of real-world objects, so I designed a creature and attacks inspired by the Flock camera (using Clip Studio Paint). I also redrew Kris, the protagonist, in some iconic poses to make them fit the style of everything else. I designed a Deltarune fight because I am very interested in the game and its characters are so varied that my design would fit decently well in the real game.
+
+I abstracted my code into several functions for the different segments of the game. The draw function uses a variable to check what part of the turn it is, running the according variable. I initially tried Switch Case to alternate what was run, but found that the draw function's iterative nature caused it to loop everything instead of only 1 segment at a time.
+
+The item and spare menu were interesting to code, both requiring me to display all the options and program the soul indicator to cycle through them. The menus just use the up and down arrows, looping if they continue to press one. The spare menu checks whether the player has enough TP to perform an action, greying out the option if they cannot. Whereas the item menu iterates through the item list to create the menu, letting it automatically remove the used item from the list on consumption.
+
+For several pieces of code, I used https://p5js.org/ to find the needed code for what I wanted to do - namely, the keyIsDown code to allow constant movement during the enemy attack by checking if individual keys are currently being held down and performing an action if they are. Additionally, I designed a background for my project within the HTML file. I found additional support on HTML at W3Schools (https://www.w3schools.com/), that let me colour the background and add a title. For this to look good, I also centered my program in the window, programming it to be interactive positioning with the window.
+
+I used Deltarune music and sound effects in my game - the song 'Attack of the Killer Queen' from Deltarune Chapter 2 being my background music. I chose this song because of its electronic tone matching the theme of my enemy design. However, I found that the audio sometimes fails to run, despite no changes to the code being made.
+'Attack of the Killer Queen' by Toby Fox: https://www.youtube.com/watch?v=XR2QQMfeJbg&list=RDXR2QQMfeJbg&start_radio=1
